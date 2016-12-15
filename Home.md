@@ -20,4 +20,6 @@ Welcome to the passport wiki!
 
 **Issue** [#4](https://github.com/downgoon/passport/issues/4)
 
+“找回密码”又称“忘记密码”。
+
 ![找回密码会话框](https://cloud.githubusercontent.com/assets/23731186/20996639/dfa1fafe-bd39-11e6-8d8f-bf994e18a0c6.png)
